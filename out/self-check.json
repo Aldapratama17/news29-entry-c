@@ -1,0 +1,23 @@
+{
+  "file": "out/candidateC.png",
+  "format": "PNG",
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "bytes": 289800,
+  "limit_bytes": 1048576,
+  "valid": true,
+  "date": "29 NOVEMBER 2026",
+  "story_count": 6,
+  "minimum_font_size_px": 20,
+  "stories": [
+    "Spain election",
+    "Iran / Starlink",
+    "Myanmar airstrikes",
+    "Afghanistan school blast",
+    "Peru and Ecuador floods",
+    "US Black Friday"
+  ],
+  "graphics": "Programmatic Pillow polygons, lines, shapes and type"
+}
